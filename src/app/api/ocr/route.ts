@@ -6,7 +6,7 @@ export async function POST(req: NextRequest) {
   const response = await fetch("https://openrouter.ai/api/v1/chat/completions", {
     method: "POST",
     headers: {
-      "Authorization": "Bearer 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",
+      "Authorization": "Bearer key api",
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
